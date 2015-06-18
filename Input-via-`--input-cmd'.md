@@ -1,7 +1,5 @@
-* Input from one gzip'ed fastq file named *reads.fastq.gz*:
-```
--r reads.fastq.gz
-```
+WARNING: all reads input via `--input-cmd` are taken by MEGAHIT as Single-ended.
+
 * Input from two fasta files *sample_1.fa* and *sample_2.fa*:
 ```
 --input-cmd "cat sample_[12].fa"
