@@ -13,3 +13,6 @@ A: Please refer to [this page](https://github.com/voutcn/megahit/wiki/Input-via-
 
 ### Q: Is it possible to visualize MEGAHIT's assembly graph?
 A: Yes. Please refer to [Visualizing-MEGAHIT's-contig-graph](https://github.com/voutcn/megahit/wiki/Visualizing-MEGAHIT's-contig-graph).
+
+### Q: How to solve the problem of "Error occurs when assembling contigs for k=xxx [Exit code -4]"
+A: Recompile MEGAHIT by `make clean && make disablempopcnt=1`.
