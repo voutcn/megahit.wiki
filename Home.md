@@ -9,7 +9,7 @@ A: Since version 0.3.0, MEGAHIT will set the memory for its sdbg_builder automat
 ####Q: Can MEGAHIT support pair-end reads?
 A: Yes since version 0.3.0. In previous version PE reads are taken by MEGAHIT as Single-ended.
 
-####Q: How do to use `--input-cmd` option?
+####Q: Ho to use `--input-cmd` option?
 A: Please refer to [this page](https://github.com/voutcn/megahit/wiki/Input-via-%60--input-cmd'). However, basically `--input-cmd` is not recommended since version 0.3.0, because all reads input in this way are taken as single-ended.
 
 ####Q: Is it possible to visualize MEGAHIT's assembly graph?
