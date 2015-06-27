@@ -19,4 +19,4 @@ A: Yes. Please refer to [Visualizing-MEGAHIT's-contig-graph](https://github.com/
 A: Recompile MEGAHIT by `make clean && make disablempopcnt=1`.
 
 ####Q: There are many files in the folder `intermediate_contigs`, what are they?
-A: See [this post](https://github.com/voutcn/megahit/wiki/contigs-output-by-MEGAHIT)
+A: See [this post](https://github.com/voutcn/megahit/wiki/contigs-output-by-MEGAHIT).
