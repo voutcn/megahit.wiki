@@ -17,3 +17,6 @@ A: Yes. Please refer to [Visualizing-MEGAHIT's-contig-graph](https://github.com/
 
 ####Q: How to solve the problem of "Error occurs when assembling contigs for k=xxx [Exit code -4]"?
 A: Recompile MEGAHIT by `make clean && make disablempopcnt=1`.
+
+####Q: There are many files in the folder `intermediate_contigs`, what are they?
+A: Coming soon.
