@@ -44,7 +44,7 @@ Assembled contigs are located in *SRR341725.megahit_asm/final.contigs.fa*.
 * Interleaved PE reads could be specified by `--12`
 * `-r`, `--12`, `-1` and `-2` could be specified by multiple times for assembling multiple libraries; be careful that files in `-1` and `-2` should be paired and in order
 
-## 4. Calculating contig coverage and unassembled reads
+## 4. Calculate contig coverage and extract unassembled reads
 
 **Here we only demonstrate how to calculate the contigs using [BBMap][BBMap]. You may pass the contigs any other subsequent analyses.**
 
