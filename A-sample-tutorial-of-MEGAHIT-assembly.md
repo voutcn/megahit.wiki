@@ -73,7 +73,7 @@ bbmap/pileup.sh in=aln.sam.gz out=cov.txt
 
 4.4 Extract unmapped reads (SE to `unmapped.se.fq` and PE to `unmapped.pe.fq`):
 ```bash
-samtools-1.2/samtools view -u -f4 aln.sam.gz | samtools-1.2/samtools bam2fq -s unmapped.se.fq - | gzip -c1 > unmapped.pe.fq
+samtools-1.2/samtools view -u -f4 aln.sam.gz | samtools-1.2/samtools bam2fq -s unmapped.se.fq - > unmapped.pe.fq
 ```
 
 [SRR341725]: http://www.ncbi.nlm.nih.gov/sra/?term=SRR341725
