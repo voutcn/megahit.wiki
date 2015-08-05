@@ -46,7 +46,7 @@ Tips:
 
 ## 4. Calculate contig coverage and extract unassembled reads
 
-**Here we only demonstrate how to calculate the contigs using [BBMap][BBMap]. You may pass the contigs your own subsequent analyses.**
+**Here we only demonstrate how to calculate the read coverage per contig and extract unassembled reads using [BBMap][BBMap] and [samtools][samtools]. You may pass the contigs your own subsequent analyses.**
 
 4.1 Download & install BBMap and samtools:
 
@@ -78,3 +78,4 @@ samtools-1.2/samtools view -u -f4 aln.sam.gz | samtools-1.2/samtools bam2fq -s u
 
 [SRR341725]: http://www.ncbi.nlm.nih.gov/sra/?term=SRR341725
 [BBMap]: http://sourceforge.net/projects/bbmap/
+[samtools]: http://www.htslib.org/
