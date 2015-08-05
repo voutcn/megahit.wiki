@@ -38,7 +38,7 @@ When the assembly finishes, you will see a screen message like:
 
 Assembled contigs are located in *SRR341725.megahit_asm/final.contigs.fa*.
 
-### Hints
+Tips:
 
 * Single-end reads could be specified by `-r`
 * Interleaved PE reads could be specified by `--12`
@@ -46,9 +46,35 @@ Assembled contigs are located in *SRR341725.megahit_asm/final.contigs.fa*.
 
 ## 4. Calculate contig coverage and extract unassembled reads
 
-**Here we only demonstrate how to calculate the contigs using [BBMap][BBMap]. You may pass the contigs any other subsequent analyses.**
+**Here we only demonstrate how to calculate the contigs using [BBMap][BBMap]. You may pass the contigs your own subsequent analyses.**
 
-To be filled...
+4.1 Download & install BBMap and samtools:
+
+```bash
+# BBmap
+wget http://downloads.sourceforge.net/project/bbmap/BBMap_35.24.tar.gz
+tar zvxf BBMap_35.24.tar.gz
+# samtools
+wget https://github.com/samtools/samtools/releases/download/1.2/samtools-1.2.tar.bz2
+tar xvjf samtools-1.2.tar.bz2
+cd samtools-1.2 && make -j && cd ..
+```
+
+4.2 Align reads with `bbwrap.sh` (which accepts multiple read files):
+
+```bash
+bbmap/bbwrap.sh ref=SRR341725.megahit_asm/final.contigs.fa in=SRR341725_1.fastq.gz in2=SRR341725_2.fastq.gz out=aln.sam.gz
+```
+
+4.3 Output per contig coverage to `cov.txt` with `pileup.sh`:
+```bash
+bbmap/pileup.sh in=aln.sam.gz out=cov.txt
+```
+
+4.4 Extract unmapped reads (SE to `unmapped.se.fq` and PE to `unmapped.pe.fq`):
+```bash
+samtools-1.2/samtools view -u -f4 aln.sam.gz | samtools-1.2/samtools bam2fq -s unmapped.se.fq - | gzip -c1 > unmapped.pe.fq
+```
 
 [SRR341725]: http://www.ncbi.nlm.nih.gov/sra/?term=SRR341725
 [BBMap]: http://sourceforge.net/projects/bbmap/
