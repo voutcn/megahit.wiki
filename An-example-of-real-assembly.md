@@ -68,7 +68,7 @@ bbmap/bbwrap.sh ref=SRR341725.megahit_asm/final.contigs.fa in=SRR341725_1.fastq.
 
 Tips:
 
-* `bbwrap` also accepts multiple read libraries. For example two PE library and one SE library can be aligned with `in=pe1_1.fq,pe2_1.fq,se.fq in2=pe1_2.fq,pe2_2.fq`
+* `bbwrap` also accepts multiple read libraries. For example two PE libraries and one SE library can be aligned with `in=pe1_1.fq,pe2_1.fq,se.fq in2=pe1_2.fq,pe2_2.fq`
 * `kfilter` is the minimum length of consecutive exact matches for an alignment, which is set to k_min + 1
 * `maxindel` limits the indel size
 * `subfilter` limits the number of mismatches for an alignment
