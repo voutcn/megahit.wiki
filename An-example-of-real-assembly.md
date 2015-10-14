@@ -63,7 +63,7 @@ cd samtools-1.2 && make -j && cd ..
 4.2 Align reads with `bbwrap.sh`:
 
 ```bash
-bbmap/bbwrap.sh ref=SRR341725.megahit_asm/final.contigs.fa in=SRR341725_1.fastq.gz in2=SRR341725_2.fastq.gz out=aln.sam.gz kfilter=22, subfilter=15, maxindel=80
+bbmap/bbwrap.sh ref=SRR341725.megahit_asm/final.contigs.fa in=SRR341725_1.fastq.gz in2=SRR341725_2.fastq.gz out=aln.sam.gz kfilter=22 subfilter=15 maxindel=80
 ```
 
 Tips:
