@@ -1,17 +1,13 @@
 We use a human gut dataset ([SRR341725][SRR341725]) in this tutorial.
 
-## 1. Install MEGAHIT
+## 1. Download MEGAHIT
 
 ```bash
-# clone MEGAHIT to the folder "megahit"
-git clone https://github.com/voutcn/megahit.git
-# compile MEGAHIT
-cd megahit
-make -j
-# test MEGAHIT
-make test
-# go back to the original directory 
-cd ..
+https://github.com/voutcn/megahit/releases/download/v1.2.1-beta/MEGAHIT-1.2.1-beta-Linux-static.tar.gz
+tar zvxf MEGAHIT-1.2.1-beta-Linux-static
+cd MEGAHIT-1.2.1-beta-Linux-static/bin/
+./megahit --test  # run on a toy dataset
+cd ../..
 ```
 
 ## 2. Download the data
@@ -24,7 +20,7 @@ wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR341/SRR341725/SRR341725_[12].fastq.gz
 ## 3. Assemble
 
 ```bash
-megahit/megahit -1 SRR341725_1.fastq.gz -2 SRR341725_2.fastq.gz -o SRR341725.megahit_asm
+MEGAHIT-1.2.1-beta-Linux-static/bin/megahit -1 SRR341725_1.fastq.gz -2 SRR341725_2.fastq.gz -o SRR341725.megahit_asm
 ```
 
 When the assembly finishes, you will see a screen message like:
